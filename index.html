@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Lampu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+
+<body>
+    <div class="flex flex-row items-center justify-center min-h-screen w-full bg-blue-500 gap-4 bg-white">
+        <!-- Lampu 1 -->
+        <div class="flex flex-col items-center justify-center m-4 gap-4">
+            <img src="assets/Img/off.gif " alt=" " id="lampu1">
+            <label for="AcceptConditions1" class="relative block h-8 w-14 rounded-full bg-gray-300 transition-colors [-webkit-tap-highlight-color:_transparent] has-checked:bg-green-500">
+                <input type="checkbox" id="AcceptConditions1" class="peer sr-only" onchange="saklar()"/>
+                    <span class="absolute inset-y-0 start-0 m-1 size-6 rounded-full bg-white transition-[inset-inline-start] peer-checked:start-6"></span>
+             </label>
+            <!-- <button onclick="saklar ('on', 1)" class="group inline-block rounded-sm bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 p-[2px] hover:text-white focus:ring-3 focus:outline-hidden"><span class="block rounded-xs bg-white px-8 py-3 text-sm font-medium group-hover:bg-transparent">Hidupkan Lampu</span></button>
+            <button onclick="saklar ('off', 1)" class="group inline -block rounded-full bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 p-[2px] hover:text-white focus:ring-3 focus:outline-hidden"><span class="block rounded-full bg-white px-8 py-3 text-sm font-medium group-hover:bg-transparent">Matikan Lampu</button> -->
+        </div>
+        <!-- Lampu 2 -->
+        <div class="flex flex-col items-center justify-center m-4 gap-4">
+            <img src="assets/Img/off.gif " alt=" " id="lampu2">
+            <label for="AcceptConditions2" class="relative block h-8 w-14 rounded-full bg-gray-300 transition-colors [-webkit-tap-highlight-color:_transparent] has-checked:bg-green-500">
+                <input type="checkbox" id="AcceptConditions2" class="peer sr-only" onchange="saklar()"/>
+                    <span class="absolute inset-y-0 start-0 m-1 size-6 rounded-full bg-white transition-[inset-inline-start] peer-checked:start-6"></span>
+             </label>
+            <!-- <button onclick="saklar ('on', 2)" class="group inline-block rounded-sm bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 p-[2px] hover:text-white focus:ring-3 focus:outline-hidden"><span class="block rounded-xs bg-white px-8 py-3 text-sm font-medium group-hover:bg-transparent">Hidupkan Lampu</span></button>
+            <button onclick="saklar ('off', 2)" class="group inline-block rounded-full bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 p-[2px] hover:text-white focus:ring-3 focus:outline-hidden"><span class="block rounded-full bg-white px-8 py-3 text-sm font-medium group-hover:bg-transparent">Matikan Lampu</button> -->
+        </div>
+        <!-- Lampu 3 -->
+        <div class="flex flex-col items-center justify-center m-4 gap-4">
+            <img src="assets/Img/off.gif " alt=" " id="lampu3">
+            <label for="AcceptConditions3" class="relative block h-8 w-14 rounded-full bg-gray-300 transition-colors [-webkit-tap-highlight-color:_transparent] has-checked:bg-green-500">
+                <input type="checkbox" id="AcceptConditions3" class="peer sr-only" onchange="saklar()"/>
+                    <span class="absolute inset-y-0 start-0 m-1 size-6 rounded-full bg-white transition-[inset-inline-start] peer-checked:start-6"></span>
+             </label>
+            <!-- <button onclick="saklar ('on', 3)" class="group inline-block rounded-sm bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 p-[2px] hover:text-white focus:ring-3 focus:outline-hidden"><span class="block rounded-xs bg-white px-8 py-3 text-sm font-medium group-hover:bg-transparent">Hidupkan Lampu</span></button>
+            <button onclick="saklar ('off', 3)" class="group inline-block rounded-full bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 p-[2px] hover:text-white focus:ring-3 focus:outline-hidden"><span class="block rounded-full bg-white px-8 py-3 text-sm font-medium group-hover:bg-transparent">Matikan Lampu</button> -->
+        </div>
+
+    </div>
+    <script src="saklar.js" type="application/javascript"></script>
+</body>
+
+</html>
